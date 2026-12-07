@@ -2,15 +2,15 @@
   "schema_version": 2,
   "product": "trackvisyon",
   "software": {
-    "version": "2.1.0",
+    "version": "2.1.4",
     "channel": "commercial",
     "mandatory": false,
     "minimum_supported_version": "1.0.0",
-    "installer_filename": "TrackVisyon_Setup_2.1.0.exe",
-    "installer_url": "https://github.com/TrackVisyon/TrackVisyon-Update/releases/download/v2.1.0/TrackVisyon_Setup_2.1.0.exe",
-    "installer_size": 114760488,
-    "installer_sha256": "69d5674bd1259ce0e30eca29845f7d8208489e3cfdf531b6ce181d9d0799a22c",
-    "release_date": "2026-11-23"
+    "installer_filename": "TrackVisyon_Setup_2.1.4.exe",
+    "installer_url": "https://github.com/TrackVisyon/TrackVisyon-Update/releases/download/v2.1.4/TrackVisyon_Setup_2.1.4.exe",
+    "installer_size": 114782698,
+    "installer_sha256": "c55a4ca253c80f351449e115c24e00b8894a41cc7def7c8ed05279dc7300b93e",
+    "release_date": "2026-12-06"
   },
-  "changelog": "Con TrackVisyon 2.1 puoi rendere la visuale più naturale e scegliere come segue ogni movimento della testa. Il tracking e il motore DirecTrack sono stati affinati per accompagnarti anche mentre giochi con TrackVisyon ridotto a icona."
+  "changelog": "DirecTrack rende disponibile il collegamento al gioco prima, già durante l’avvio di TrackVisyon. Quando riavvii il tracking con il motore pronto, il collegamento resta attivo. TrackVisyon può riprendere il tracking quando la webcam selezionata torna disponibile, anche se Windows le assegna un indice diverso. Grafico e anteprima sono più fluidi sul secondo schermo. Il tracking continua quando riduci la finestra a icona. In Mapping Studio, «Annulla modifica» segue la lingua scelta anche quando ridimensioni la finestra."
 }
